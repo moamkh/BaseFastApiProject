@@ -1,0 +1,323 @@
+body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* Import Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+/* Import Persian font */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap');
+
+/* RTL support */
+html[dir="rtl"] body {
+  font-family: 'Vazirmatn', 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html[dir="rtl"] .ms-2 {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+html[dir="rtl"] .me-2 {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+html[dir="rtl"] .ms-3 {
+  margin-left: 0 !important;
+  margin-right: 1rem !important;
+}
+
+html[dir="rtl"] .me-3 {
+  margin-right: 0 !important;
+  margin-left: 1rem !important;
+}
+
+html[dir="rtl"] .text-start {
+  text-align: right !important;
+}
+
+html[dir="rtl"] .text-end {
+  text-align: left !important;
+}
+
+html[dir="rtl"] .dropdown-menu {
+  text-align: right;
+}
+
+html[dir="rtl"] .list-unstyled {
+  padding-right: 0;
+}
+
+html[dir="rtl"] .list-unstyled li {
+  margin-right: 0;
+  margin-left: 1rem;
+}
+
+/* --- NEW --- Override for muted text to be readable on dark background */
+.text-muted {
+  color: #94a3b8 !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Card styling */
+.card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Button styling */
+.btn-primary {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+  font-weight: 500;
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.btn-outline-primary {
+  color: #3b82f6;
+  border-color: #3b82f6;
+  font-weight: 500;
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-outline-primary:hover {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.btn-success {
+  background-color: #10b981;
+  border-color: #10b981;
+  font-weight: 500;
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+}
+
+/* Form controls */
+.form-control {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  background-color: #1e293b;
+  border-color: #3b82f6;
+  color: #e2e8f0;
+  box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25);
+}
+
+/* --- NEW --- Make placeholder text visible */
+.form-control::placeholder {
+  color: #64748b;
+  opacity: 1; /* Override Firefox's default opacity */
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #0f172a !important;
+  border-bottom: 1px solid #334155;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #3b82f6 !important;
+}
+
+.nav-link {
+  color: #cbd5e1 !important;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #3b82f6 !important;
+}
+
+/* Badge styling */
+.badge {
+  padding: 0.5rem 0.75rem;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+/* Footer styling */
+footer {
+  background-color: #0f172a;
+  border-top: 1px solid #334155;
+}
+
+footer a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: #3b82f6;
+}
+
+/* Tournament card specific styling */
+.tournament-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.tournament-card .card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.tournament-card .card-title {
+  color: #f1f5f9;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.tournament-card .card-subtitle {
+  color: #94a3b8;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.tournament-card .card-text {
+  color: #cbd5e1;
+  flex-grow: 1;
+}
+
+/* Form styling */
+.form-label {
+  color: #e2e8f0; /* --- MODIFIED --- Brighter color for better readability */
+  font-weight: 500;
+}
+
+.form-check-input {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+.form-check-input:checked {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+/* --- NEW --- Make checkbox labels readable */
+.form-check-label {
+  color: #e2e8f0;
+}
+
+
+/* Alert styling */
+.alert {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  border-radius: 8px;
+}
+
+.alert-danger {
+  background-color: #1e293b;
+  border-color: #ef4444;
+  color: #f87171;
+}
+
+/* Tournament detail page */
+.tournament-detail .card {
+  margin-bottom: 1.5rem;
+}
+
+.tournament-detail h1 {
+  color: #f1f5f9;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.tournament-detail h5 {
+  color: #cbd5e1;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.tournament-detail ul {
+  padding-left: 1.25rem;
+  color: #cbd5e1;
+}
+
+html[dir="rtl"] .tournament-detail ul {
+  padding-right: 1.25rem;
+  padding-left: 0;
+}
+
+.tournament-detail li {
+  margin-bottom: 0.5rem;
+}
+
+/* Home page */
+.home-page h1 {
+  color: #f1f5f9;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Login/Register pages */
+.auth-page .card {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.auth-page h2 {
+  color: #f1f5f9;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.auth-page a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.auth-page a:hover {
+  text-decoration: underline;
+}

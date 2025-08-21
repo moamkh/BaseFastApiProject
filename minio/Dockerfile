@@ -1,4 +1,4 @@
-FROM minio/minio:RELEASE.2024-05-28T17-53-39Z
+FROM minio/minio
 
 COPY init.sh /init.sh
 

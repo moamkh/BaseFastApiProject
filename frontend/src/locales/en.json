@@ -1,0 +1,101 @@
+{
+  "navbar": {
+    "brand": "CodeTournaments",
+    "tournaments": "Tournaments",
+    "createTournament": "Create Tournament",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "home": {
+    "title": "Active Tournaments",
+    "searchPlaceholder": "Search tournaments...",
+    "filter": "Filter",
+    "createTournament": "Create Tournament",
+    "noTournaments": "No active tournaments",
+    "checkBack": "Check back later for new competitions"
+  },
+  "tournament": {
+    "createdBy": "Created by",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "rules": "Rules",
+    "prizes": "Prizes",
+    "problems": "Problems",
+    "register": "Register Now",
+    "registered": "You're registered!",
+    "loginToRegister": "Login to register",
+    "participants": "participants",
+    "solve": "Solve",
+    "view": "View"
+  },
+  "auth": {
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Join CodeTournaments today",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "creator": "Register as a tournament creator",
+      "createAccount": "Create Account",
+      "backToLogin": "Back to Login"
+    },
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to your account",
+      "email": "Email",
+      "password": "Password",
+      "signIn": "Sign In",
+      "createAccount": "Create Account"
+    }
+  },
+  "createTournament": {
+    "title": "Create Tournament",
+    "back": "Back",
+    "name": "Tournament Name *",
+    "description": "Description *",
+    "startDate": "Start Date *",
+    "endDate": "End Date *",
+    "rules": "Rules",
+    "addRule": "Add Rule",
+    "prizes": "Prizes",
+    "addPrize": "Add Prize",
+    "create": "Create Tournament",
+    "tips": {
+      "title": "Tournament Creation Tips",
+      "list": [
+        "Choose a clear, descriptive name",
+        "Provide detailed description and rules",
+        "Set appropriate duration for the tournament",
+        "Offer attractive prizes to encourage participation",
+        "Test your problems before publishing"
+      ]
+    },
+    "preview": {
+      "title": "Preview",
+      "start": "Start",
+      "end": "End"
+    }
+  },
+  "footer": {
+    "slogan": "Compete, code, and conquer!",
+    "links": {
+      "title": "Links",
+      "about": "About",
+      "contact": "Contact",
+      "privacy": "Privacy Policy"
+    },
+    "connect": {
+      "title": "Connect",
+      "twitter": "Twitter",
+      "github": "GitHub",
+      "discord": "Discord"
+    },
+    "copyright": "CodeTournaments. All rights reserved."
+  },
+  "language": {
+    "switch": "Language",
+    "english": "English",
+    "persian": "فارسی"
+  }
+}

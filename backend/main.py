@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-import boto3
+from minio import Minio
 import psycopg2
 import os
 
@@ -13,14 +13,14 @@ def read_root():
 
 @app.get("/s3-buckets")
 def list_buckets():
-    s3 = boto3.client(
-        "s3",
-        endpoint_url=os.getenv("MINIO_ENDPOINT"),
-        aws_access_key_id=os.getenv("MINIO_ACCESS_KEY"),
-        aws_secret_access_key=os.getenv("MINIO_SECRET_KEY"),
+    client = Minio(
+        os.getenv("MINIO_ENDPOINT"),
+        access_key=os.getenv("MINIO_ACCESS_KEY"),
+        secret_key=os.getenv("MINIO_SECRET_KEY"),
+        secure=False,  # Set to True if using HTTPS
     )
-    buckets = s3.list_buckets()
-    return {"buckets": [bucket["Name"] for bucket in buckets]}
+    buckets = client.list_buckets()
+    return {"buckets": [bucket.name for bucket in buckets]}
 
 
 @app.get("/db-users")
